@@ -1,6 +1,7 @@
 # Web Development Resources
 
-Curated references for learning and working with modern web technologies.
+Curated references for learning and working with modern web design and
+development tools, frameworks, and workflows.
 
 ## Categories
 
@@ -15,6 +16,24 @@ Curated references for learning and working with modern web technologies.
 - [MDN CSS Guide](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [CSS-Tricks Almanac](https://css-tricks.com/almanac/)
 - [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [PostCSS](https://postcss.org/)
+- [Autoprefixer](https://autoprefixer.github.io/)
+- [Modern CSS Solutions](https://moderncss.dev/)
+
+### Frameworks & Libraries
+
+- [React](https://react.dev/)
+- [Vue](https://vuejs.org/)
+- [Svelte](https://svelte.dev/)
+- [Next.js](https://nextjs.org/)
+- [Astro](https://astro.build/)
+
+### TypeScript & Runtime
+
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/)
+- [Node.js Docs](https://nodejs.org/en/docs)
+- [Deno Docs](https://docs.deno.com/)
+- [Bun Docs](https://bun.sh/docs)
 
 ### JavaScript
 
@@ -23,7 +42,14 @@ Curated references for learning and working with modern web technologies.
 - [javascript.info](https://javascript.info/)
 - [Eloquent JavaScript](https://eloquentjavascript.net/)
 - [TC39 Proposals](https://tc39.es/proposals/)
-- [Node.js Docs](https://nodejs.org/en/docs)
+
+### UI, Design & Inspiration
+
+- [Figma](https://www.figma.com/)
+- [Material Design](https://m3.material.io/)
+- [Radix UI](https://www.radix-ui.com/)
+- [shadcn/ui](https://ui.shadcn.com/)
+- [Awwwards](https://www.awwwards.com/)
 
 ### Accessibility
 
@@ -36,6 +62,24 @@ Curated references for learning and working with modern web technologies.
 - [Can I use](https://caniuse.com/)
 - [PageSpeed Insights](https://pagespeed.web.dev/)
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools/)
+- [ESLint](https://eslint.org/)
+- [Prettier](https://prettier.io/)
+- [Vite](https://vitejs.dev/)
+- [GitHub Actions](https://docs.github.com/actions)
+
+### Testing
+
+- [Vitest](https://vitest.dev/)
+- [Playwright](https://playwright.dev/)
+- [Jest](https://jestjs.io/)
+- [Testing Library](https://testing-library.com/)
+
+### Productivity & Automation
+
+- [npm](https://www.npmjs.com/)
+- [pnpm](https://pnpm.io/)
+- [GitHub Copilot](https://github.com/features/copilot)
+- [ChatGPT](https://chatgpt.com/)
 
 ## Contributing
 
