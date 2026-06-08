@@ -21,6 +21,9 @@ Curated references for learning and working with modern web technologies.
 - [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 - [You Don't Know JS Yet](https://github.com/getify/You-Dont-Know-JS)
 - [javascript.info](https://javascript.info/)
+- [Eloquent JavaScript](https://eloquentjavascript.net/)
+- [TC39 Proposals](https://tc39.es/proposals/)
+- [Node.js Docs](https://nodejs.org/en/docs)
 
 ### Accessibility
 
