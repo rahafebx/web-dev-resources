@@ -57,6 +57,26 @@ development tools, frameworks, and workflows.
 - [A11Y Project Checklist](https://www.a11yproject.com/checklist/)
 - [MDN Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility)
 
+### AI for Web Design & Development
+
+- [GitHub Copilot](https://github.com/features/copilot)
+- [ChatGPT](https://chatgpt.com/)
+- [Claude](https://claude.ai/)
+- [Google AI Studio](https://aistudio.google.com/)
+- [Vercel v0](https://v0.dev/)
+- [Cursor](https://cursor.com/)
+- [Figma AI](https://www.figma.com/ai/)
+- [Midjourney](https://www.midjourney.com/)
+
+### AI Resources
+
+- [OpenAI Cookbook](https://cookbook.openai.com/)
+- [Anthropic Docs](https://docs.anthropic.com/)
+- [Google Gemini API Docs](https://ai.google.dev/)
+- [OpenRouter](https://openrouter.ai/)
+- [LangChain](https://www.langchain.com/)
+- [Vercel AI SDK](https://sdk.vercel.ai/)
+
 ### Tools
 
 - [Can I use](https://caniuse.com/)
