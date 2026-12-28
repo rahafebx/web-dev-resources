@@ -83,6 +83,7 @@ development tools, frameworks, and workflows.
 - [PageSpeed Insights](https://pagespeed.web.dev/)
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools/)
 - [ESLint](https://eslint.org/)
+- [BestJSON](https://bestjson.com/) - Format and validate saved JSON locally in the browser while preserving original number tokens.
 - [Prettier](https://prettier.io/)
 - [Vite](https://vitejs.dev/)
 - [GitHub Actions](https://docs.github.com/actions)
